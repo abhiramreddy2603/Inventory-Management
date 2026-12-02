@@ -2,9 +2,11 @@
 
 A team-based Machine Learning project that predicts whether inventory items are at risk of **Stockout or Overstock** using historical inventory data.
 
+**Live Application:** [Inventory Management – Stock Risk Prediction](https://inventory-management-dogskzx687l5tscvqqkiaf.streamlit.app/)
+
 ## Project Objective
 
-The objective is to identify inventory risks and support better procurement, demand planning and supply chain decisions.
+The objective is to identify inventory risks and support better procurement, demand planning, and supply chain decisions.
 
 - **Stockout:** Insufficient inventory to meet demand.
 - **Overstock:** Excess inventory leading to increased holding and storage costs.
@@ -18,7 +20,7 @@ The objective is to identify inventory risks and support better procurement, dem
 
 ### Input Features
 
-**Numerical:**
+**Numerical Features**
 - Current Stock
 - Average Daily Demand
 - Lead Time Days
@@ -27,12 +29,12 @@ The objective is to identify inventory risks and support better procurement, dem
 - Stock Turnover Ratio
 - Forecast Error
 
-**Categorical:**
+**Categorical Features**
 - Season
 - Item Category
 - Supplier Reliability
 
-Target classes: `stockout` and `overstock`.
+**Target Classes:** `stockout` and `overstock`
 
 ## Project Workflow
 
@@ -44,7 +46,7 @@ Target classes: `stockout` and `overstock`.
 6. Model Training and Comparison
 7. Model Evaluation
 8. Best Model Selection
-9. Streamlit Application
+9. Streamlit Application Development
 
 ## Machine Learning Models
 
@@ -64,7 +66,7 @@ Three classification algorithms were evaluated:
 
 **Selected Model: Decision Tree**
 
-The Decision Tree achieved the highest Macro F1 score of approximately 0.95.
+The Decision Tree achieved the highest Macro F1 score of approximately **0.95** among the evaluated models.
 
 ## Streamlit Application
 
@@ -75,6 +77,9 @@ The project includes an interactive Streamlit application that allows users to:
 - Predict Stockout or Overstock conditions.
 - View prediction results and input details.
 - View prediction probabilities.
+
+**Try the Live Application:**  
+[Open Inventory Management App](https://inventory-management-dogskzx687l5tscvqqkiaf.streamlit.app/)
 
 ## Run Locally
 
@@ -92,10 +97,10 @@ streamlit run app.py
 
 ## Technologies Used
 
-Python, Pandas, Scikit-learn, Joblib, Streamlit, Jupyter Notebook and Excel.
+Python, Pandas, Scikit-learn, Joblib, Streamlit, Jupyter Notebook, and Excel.
 
 ## Project Context
 
-Completed as a collaborative team project as part of the ExcelR Data Science training programme.
+Completed as a collaborative team project as part of the **ExcelR Data Science Training Programme**.
 
-The project demonstrates the application of machine learning classification to inventory risk management.
+The project demonstrates the application of machine learning classification techniques to inventory risk management.
